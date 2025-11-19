@@ -33,6 +33,15 @@
 
 # Visual Studio cache directory
 .vs/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
 
 # Gradle cache directory
 .gradle/
